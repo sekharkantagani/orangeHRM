@@ -37,6 +37,7 @@ public void user_click_on_login_button_successfully() {
 public void verif_user_shoyld_navigate_to_home_page() throws InterruptedException {
 	
 	Assert.assertEquals(loginPage.getPageTitle(), "OrangeHRM");
+	System.out.println("User is on home page");
 	Thread.sleep(5000);
 		
     
