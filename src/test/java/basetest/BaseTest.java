@@ -9,7 +9,7 @@ public class BaseTest {
 
 	    public static WebDriver driver;
 
-	    public void setup() {
+	    public static void setup() {
 
 	        driver = new ChromeDriver();
 	        driver.manage().window().maximize();
@@ -17,9 +17,11 @@ public class BaseTest {
 	        driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
 	    }
 
-	    public void tearDown() {
+	    public static void tearDown() {
 
-	        driver.quit();
+	    	if (driver != null) {
+	            driver.quit();
+	        }
 	    
 	}
 

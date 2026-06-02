@@ -8,7 +8,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pages.LoginPage;
 
-public class loginstep extends BaseTest{
+public class loginstep {
 
 	LoginPage loginPage;
 
@@ -16,7 +16,7 @@ public class loginstep extends BaseTest{
 public void user_should_be_on_login_page() {
    
    
- loginPage=new LoginPage(driver);
+ loginPage=new LoginPage(BaseTest.driver);
  
 }
 
